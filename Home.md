@@ -1,6 +1,6 @@
 # Documnet
 ## Install
-### Install in windows
+[Install in windows](https://github.com/zhangguobo/hello-word/wiki#install-in-windows-1)
 ### Install in Mac
 ### Install in Linux
 
