@@ -1,5 +1,6 @@
-.. _quickstart:
-
+=========
+MyQickstart
+=========
 ==========
 Quickstart
 ==========
