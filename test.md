@@ -11,16 +11,16 @@ install it
 
 
 ================
-sample code
+.. sample code
 ================
-`
+`` file::
 #include <stdio.h>
 int main()
 {
     printf("hello word!");
     return 0;
 }
-`
+``
 
 
 
